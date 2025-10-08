@@ -1,0 +1,30 @@
+body {
+
+    background-color: rgb(27, 114, 185);
+
+    color: azure;
+    text-align: center;
+    font-family: "Henny Penny", system-ui;
+
+
+
+
+
+}
+
+h1 {
+
+    background-color: rgb(202, 68, 63);
+    font-family: "Kablammo", system-ui;
+
+}
+
+
+#div1 {
+
+    margin-bottom: 10px;
+    margin-left: 10px;
+    display: inline-block;
+   background-color: black;
+
+}
